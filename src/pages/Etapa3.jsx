@@ -75,7 +75,7 @@ export default function Etapa3() {
 
                         <div className='mt-8 mb-5'>
                             <button
-                                type="submit"
+                                type="button"
                                 className='text-black font-bold bg-green-500 w-full py-3 rounded-4xl hover:bg-green-600 transition'>
                                 Inscrever-se
                             </button>
