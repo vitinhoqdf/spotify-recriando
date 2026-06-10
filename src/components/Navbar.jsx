@@ -1,5 +1,5 @@
 import React from 'react'
-import "./css/NavBar.css"
+import "./css/Navbar.css"
 import { useState } from 'react'
 
 
